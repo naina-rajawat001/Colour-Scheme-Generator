@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Inter", sans-serif;
+}
+
+
+
+main {
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-rows: 1fr 5fr 1.15fr;
+    grid-template-columns: repeat(6, 1fr);
+    background-color: #EEEEEE;
+}
+
+.header {
+    grid-row: 1;
+    grid-column: 1/ span 6;
+    padding: 25px 15px;
+    border: 1px solid #D1D5DB;
+    box-shadow: 0 4 11px #000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.color-picker {
+    width: 50px;
+    height: 42px;
+    border: 0.5px solid #313131;
+    
+}
+
+.scheme-selector {
+    width: 315px;
+    height: 42px;
+    margin: 0 15px;
+    border: 1px solid #D1D5DB;
+    outline: none;
+    border-radius: 6px;
+    color: #111827;
+    font-size: 16px;
+    font-weight: 400;
+    padding: 10px 20px;
+
+}
+
+.get-request-btn {
+    width: 125px;
+    height: 42px;
+    border-radius: 4px;
+    border: 1px solid #D1D5DB;
+    box-shadow: 0 1 2px #000000;
+    font-size: 12px;
+    color: #374151;
+}
+
+.color-palete {
+    grid-row: 2 / span 1;
+    grid-column: 1 / span6;
+    background-color: #EEEEEE;
+}
+
+
+.img-color {
+    border-right: 5px solid #EEEEEE ;
+}
+
+
+img {
+    width: 100%;
+    height: 100%;
+}
+
+#box1 {
+    grid-column: 1 / span 1 ;
+}
+
+
+#box2 {
+    grid-column: 2 / span 1 ;
+    
+}
+
+
+#box3 {
+    grid-column: 3/ span 1 ;
+    
+}
+
+
+#box4 {
+    grid-column: 4 / span 1 ;
+    
+}
+
+
+#box5 {
+    grid-column: 5 / span 1 ;
+   
+}
+
+
+#box6 {
+    grid-column: 6 / span 1 ;;
+}
+
+.img-color-name {
+    text-align: center;
+    align-self: center;
+    justify-self: center;
+    width: 100%;
+}
+
+#box1-name {
+    grid-column: 1 / span 1 ;
+
+}
+
+
+#box2-name {
+    grid-column: 2 / span 1 ;
+}
+
+
+#box3-name {
+    grid-column: 3/ span 1 ;
+    
+}
+
+
+#box4-name {
+    grid-column: 4 / span 1 ;
+    
+}
+
+
+#box5-name {
+    grid-column: 5 / span 1 ;
+    
+}
+
+
+#box6-name {
+    grid-column: 6 / span 1 ;
+}
+
+
