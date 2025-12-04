@@ -10,20 +10,40 @@
     <title>Colour Scheme Generator</title>
 </head>
 <body>
+   
+    
+
     <main>
         <section class="header" id="header">
-            <input type="color" class="color-picker" id="color-picker">
-            <select class="scheme-selector">
+            <div class="parent-div">
+                <input type="color" class="color-picker" id="color-picker" value="#ffffff">
+                <div class="color-instruction" id="color-instruction" style="display: none;">
+                    <img src="/download.svg">
+                    <p>Choose color</p>
+                </div>
+            </div>
+            <select class="scheme-selector" id="scheme-selector">
                 <option value="monochrome">monochrome</option>
                 <option value="monochrome-dark">monochrome-dark</option>
                 <option value="monochrome-light">monochrome-light</option>
                 <option value="analogic">analogic</option>
-                <option value="complement">complement</option>
+                <option value="complement" selected>complement</option>
                 <option value="analogic-complement">analogic-complement</option>
                 <option value="triad">triad</option>
                 <option value="quad">quad</option>
             </select>
-            <button class="get-request-btn"id="get-scheme">Get Color Scheme</button>
+            <div class="scheme-instuction" id="scheme-instruction" style="display: none;">
+                <img src="/download.svg">
+                <p>select scheme</p>
+            </div>
+            <div class="btn-parent">
+                <button class="get-request-btn" id="get-scheme">Get Color Scheme</button>
+                <div class="get-scheme-instruction" id="btn-instruction" style="display: none;">
+                    <img src="/download.svg">
+                    <p>click here for scheme</p>
+                </div>
+            </div>
+            
         </section>
         <div class="img-color" id="box1"><img id="img-color-1" class="color"></div>
         <div class="img-color" id="box2"><img id="img-color-2" class="color"></div>
@@ -41,4 +61,9 @@
     <script src="script.js"></script>
 </body>
 </html>
+
+
+
+
+
 

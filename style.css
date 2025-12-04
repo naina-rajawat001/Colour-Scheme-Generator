@@ -40,7 +40,7 @@ main {
     width: 50px;
     height: 42px;
     border: 0.5px solid #313131;
-    
+    position: relative;
 }
 
 .scheme-selector {
@@ -157,4 +157,69 @@ img {
     grid-column: 6 / span 1 ;
 }
 
+.parent-div {
+    position: relative;
+}
 
+.color-instruction {
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    top: 50px;
+    left: -70px;
+    color: #000000;
+    font-weight: 800;
+}
+
+.color-instruction img {
+    width: 50px;
+    height: 50px;
+    position: inherit;
+    top: -10px;
+    right: -10px;
+}
+
+.color-instruction p {
+    font-size:21px;
+
+}
+
+
+.scheme-instuction {
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    top: 100px;
+    font-weight: 800;
+    font-size: 21px;
+}
+
+.scheme-instuction img {
+    width: 50px;
+    position: inherit;
+    top: -50px;
+    right: -10px;
+}
+
+
+.btn-parent {
+    position: relative;
+}
+
+.get-scheme-instruction {
+  height: 100px;
+    width: 100px;
+    position: absolute;
+    top: 70px;
+    left: -10px;
+    color: #000000;
+    font-weight: 800;
+}
+
+
+.get-scheme-instruction img {
+    width: 50px;
+    position: inherit;
+    top: -50px;
+    right: -10px;
+}  
